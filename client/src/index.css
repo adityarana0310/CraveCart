@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0F4C3A;
+  --color-primary-dark: #0A382A;
+  --color-accent: #F5C220;
+  --color-accent-hover: #E0B015;
+  --color-background: #F3F3F1;
+  --color-surface: #FFFFFF;
+  --color-text: #111111;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+  }
+}
